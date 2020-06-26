@@ -15,4 +15,11 @@
 ## Edit Tasks
 ![](https://raw.githubusercontent.com/softwarewarriors/taskjeeves/master/doc/Edit.JPG)
 
+# Security Policy
+[Task Jeeves Security Policy](security.md)
 
+# Privacy Policy
+[Task Jeeves Privacy Policy](privacy.md)
+
+# User Agreement
+[Task Jeeves User Agreement](user.md)
