@@ -16,10 +16,10 @@
 ![](https://raw.githubusercontent.com/softwarewarriors/taskjeeves/master/doc/Edit.JPG)
 
 # Security Policy
-[Task Jeeves Security Policy](security.md)
+[Task Jeeves Security Policy](doc/security.md)
 
 # Privacy Policy
-[Task Jeeves Privacy Policy](privacy.md)
+[Task Jeeves Privacy Policy](doc/privacy.md)
 
 # User Agreement
-[Task Jeeves User Agreement](user.md)
+[Task Jeeves User Agreement](doc/user.md)
