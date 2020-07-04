@@ -1,0 +1,6 @@
+* [Home](https://github.com/softwarewarriors/taskjeeves/wiki)
+* [User Guide](https://github.com/softwarewarriors/taskjeeves/wiki/User-Guide)
+* [License](https://github.com/softwarewarriors/taskjeeves/wiki/License)
+* [Privacy Policy](https://github.com/softwarewarriors/taskjeeves/wiki/Privacy-Policy)
+* [Security Policy](https://github.com/softwarewarriors/taskjeeves/wiki/Security-Policy)
+* [Contact Us](https://github.com/softwarewarriors/taskjeeves/wiki/Contact-Us)
