@@ -1,5 +1,10 @@
 # User Guide
 
+## TABLE OF CONTENTS
+* [INSTALLATION](#installation)
+* [RUNNING THE SYSTEM](#running-the-system)
+* [WALKTHROUGH](#walkthrough)
+
 ## INSTALLATION
 First, [install Meteor](https://www.meteor.com/install).
 
@@ -138,6 +143,3 @@ You click the "Edit" link to go to the Edit Task page, shown next.
 After clicking on the "Edit" link associated with a task, this page displays that allows you to change and save it:
 
 ![](https://raw.githubusercontent.com/softwarewarriors/taskjeeves/master/doc/Edit.JPG)
-
-## Security notes, caveats and disclaimers related to usage of your software
-## A release license or copyright to your work
